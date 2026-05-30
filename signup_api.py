@@ -152,8 +152,8 @@ def verify_otp(request:verify_otp_signup):
             
             # 2. Insert persistent profile user info
             cursor.execute("""
-                INSERT INTO users(email, h_number, r_number, p_number, pass, name)
-                VALUES(%s, %s, %s, %s, %s, %s)
+                INSERT INTO users(email, h_number, r_number, p_number, pass, name, credits)
+                VALUES(%s, %s, %s, %s, %s, "0")
             """, (email, h_number, r_number, p_number, password, name))
             db.commit() # Commit right away!
 
