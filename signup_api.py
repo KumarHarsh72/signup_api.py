@@ -269,7 +269,7 @@ def verify_otp(request:verify_otp_signup):
                     <body>
                         <div class="email-container">
                             <div class="header">
-                                <img class="brand-logo" src="https://your-hosting-website.com/logo.png" alt="BitLX Logo">
+                                <img class="brand-logo" src="https://drive.google.com/file/d/1Q34AqMxREa3enlxDK6FnAVaaWafYLTUQ/view?usp=drive_link" alt="BitLX Logo">
                                 <h1>BIT<span>_LX</span></h1>
                             </div>
                             
