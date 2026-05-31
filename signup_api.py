@@ -51,6 +51,11 @@ def signUp(request:signup):
             cursor = db.cursor()
 
             cursor.execute("""
+                DELETE FROM email_otp_signup
+                where email = %s
+            """,(email,))
+
+            cursor.execute("""
                 select email from users
                 where email = %s
             """,(email,))
