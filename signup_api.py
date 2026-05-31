@@ -351,7 +351,7 @@ def verify_otp(request:verify_otp_signup):
     finally:
         if cursor:
             cursor.close()
-        if db:
+        if db and db.is_connected():
             db.close()
 
 
